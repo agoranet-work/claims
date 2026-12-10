@@ -1,0 +1,11 @@
+{
+ "claim": "A-005",
+ "checker": "Gravit Open Network Foundation",
+ "relation_to_author": "author",
+ "date": "2026-12-10",
+ "environment": "Debian 12 server, 2 vCPU, Python 3.11.2, rustc 1.99.1 (4,216 seeds); Apple M1, macOS 27, Python 3.12.15, rustc 1.99.0 (5,784 seeds)",
+ "command": "python tools/difftest_runner.py . <from> <to> <workers> seeds.jsonl",
+ "code_version": "verifier f820543",
+ "result": "REPRODUCED",
+ "notes": "100,000,000 of 100,000,000 identical; no failed seed; per-seed lines in reports/difftest-ext-2026-12-10/seeds.jsonl.gz"
+}
