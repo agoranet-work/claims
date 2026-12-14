@@ -1,0 +1,12 @@
+{
+ "claim": "A-005",
+ "checker": "Konrad Gruszka, b7n0de",
+ "relation_to_author": "none",
+ "date": "2026-12-13",
+ "environment": "AMD Ryzen 9 5900X, Ubuntu 22.04.5, Python 3.10.12, rustc 1.95.0, offline, six workers",
+ "command": "python tools/difftest_runner.py with 100 seeds derived from SHA-256 of 'b7n0de gravit 13.12.2026 #i', mapped into 30001 to 40000 (98 distinct); compared with reports/difftest-ext-2026-12-10/seeds.jsonl.gz",
+ "code_version": "verifier 01fa8c5",
+ "result": "REPRODUCED",
+ "output_sha256": "016aa329891b66c88b3356c79e475c7b144008def4f180b53252995b6fccc346",
+ "notes": "98 of 98 seed reports identical to the published lines except the timings, 980,000 cases. A further 1,000,000 cases outside the range: Python and Rust identical. In his words: their code on their vectors, not an independent implementation, not a security audit. Write-up and run data: https://b7n0de.com/external-reproduction/gravit-verifier-2026-12-13/ ; output_sha256 is that of his seeds_a.jsonl."
+}
