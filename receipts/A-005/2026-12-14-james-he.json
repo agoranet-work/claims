@@ -1,0 +1,11 @@
+{
+ "claim": "A-005",
+ "checker": "James He",
+ "relation_to_author": "none",
+ "date": "2026-12-14",
+ "environment": "Debian 13 x86_64, Python 3.12.15, rustc 1.100.1",
+ "command": "python tools/difftest_runner.py . 31000 31099 <workers> my-seeds.jsonl; python compare_seeds.py reports/difftest-ext-2026-12-10/seeds.jsonl.gz my-seeds.jsonl",
+ "code_version": "verifier 97fedf4",
+ "result": "REPRODUCED",
+ "notes": "Seeds 31000 to 31099, 1,000,000 cases: Python and Rust identical; compare_seeds.py printed \"100 seeds compared, 100 equal to the published lines\" and RESULT: REPRODUCED. Reported by email on 14 Dec 2026; recorded with his consent."
+}
