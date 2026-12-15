@@ -1,0 +1,12 @@
+{
+  "claim": "A-005",
+  "checker": "Lars Kroehl (MolTrust / CryptoKRI GmbH)",
+  "relation_to_author": "none",
+  "date": "2026-12-15",
+  "environment": "Apple M4, 10 cores, macOS 27.2.1, Python 3.12.16, rustc 1.100.1; fresh directory, clean environment, macOS sandbox without access to the home directory, no network during the run",
+  "command": "python tools/difftest_runner.py <verifier at f820543> 36391 36490 8 my-seeds-f820543.jsonl; python reports/external-2026-12-13/compare_seeds.py reports/difftest-ext-2026-12-10/seeds.jsonl.gz my-seeds-f820543.jsonl",
+  "code_version": "verifier f820543 (runner tools/difftest_runner.py from 21370f0)",
+  "result": "REPRODUCED",
+  "output_sha256": "0a7459be8d1579bb57e70a3785fadb15800219ec51ba1219e6c264e64ecb778f",
+  "notes": "Seeds 36391 to 36490 (start drawn at random), 1,000,000 cases, 8 workers, 2026-12-14T23:35Z to 23:56Z. mismatches 0 in every seed; compare_seeds.py printed \"100 seeds compared, 100 equal to the published lines\" and RESULT: REPRODUCED. output_sha256 is the hash of my-seeds-f820543.jsonl. The same seeds run first on main at 21370f0 (release 0.9.1), output file my-seeds.jsonl, SHA-256 93e27f9297f9742291baf0b2f78249bf0fcb15ab04be8fa004eca3ab1842d955: Python and Rust again identical in all 1,000,000 cases, but compare_seeds.py printed \"100 seeds compared, 0 equal to the published lines\" and RESULT: NOT REPRODUCED. Only identical_by_state_status differs (summed over the 100 seeds: REJECTED -7,294, Verified Fact SUCCESS +3,721, Probabilistic Assessment DEGRADED +4,225); the generated cases are the same. The change comes from 4b5a581 (GHSA-8m5r-qjj5-7697), so the instruction in reports/difftest-ext-2026-12-10/README.md that any seed must equal its published line holds for f820543, not for main. The run used the Foundation's own code; it is not an independent implementation or a security audit. Executed by a scripted session on the checker's machine."
+}
