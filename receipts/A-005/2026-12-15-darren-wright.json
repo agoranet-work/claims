@@ -1,0 +1,12 @@
+{
+ "claim": "A-005",
+ "checker": "Darren Wright, Sencor AI",
+ "relation_to_author": "none (no employment, funding or shared ownership); Gravit separately checks Sencor's published evidence",
+ "date": "2026-12-15",
+ "environment": "Ubuntu 24.04.5 LTS, AMD EPYC 9V45 96-Core Processor, Python 3.12.3, rustc 1.100.1 (20ddd0171 2026-11-25); a hosted runner of GitHub, https://github.com/diggertydog/outside-checks/actions/runs/49545096461/attempts/1",
+ "command": "python tools/difftest_runner.py . 30362 30481 1 my-seeds.jsonl; compare_seeds.py",
+ "code_version": "verifier 97fedf4",
+ "result": "REPRODUCED",
+ "output_sha256": "4784e759a79b5b3d143b3c15a475cadf0c1233a66b5fb95328a1db289ab84684",
+ "notes": "This is a sample, not the whole claim: 120 of the 10,000 published seeds, and 1,200,000 of their 100,000,000 cases (1.2 percent). The other 98,800,000 cases were not checked. The claim's second sentence, on 300,000,000 cases in three runs, was not checked. Gravit's own tool made the cases and compared the two kernels. Sencor did not check that tool's answers with a tool of its own. The run's machine record has no value in these entries: \"built from\", \"files in the home folder not from the author's repository\". The commit is shown by the output of the step \"source\" only. 120 of 120 seed lines equal the published lines, timings left out. Sencor's automated system ran the check. The seeds come from round 34841812 of the public drand beacon, which the declaration named before the value existed. output_sha256 is that of my-seeds.jsonl. Signed verdict record: sha256 495d68923dcbef9493196a4e012a71571447e6ebe717c2ecdaccee1d20dfcf97."
+}
