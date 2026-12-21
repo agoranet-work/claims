@@ -1,0 +1,12 @@
+{
+ "claim": "A-005",
+ "checker": "Pavel (GitHub pvynych)",
+ "relation_to_author": "volunteer of the Foundation (AI management); not a Board member, not an author of the verifier code, not paid for the run",
+ "date": "2026-12-21",
+ "environment": "Intel Core i5-12600KF; Docker on Windows 11 (WSL2), Debian 12; Python 3.11.2, rustc 1.100.1",
+ "command": "python tools/difftest_runner.py over seeds 33872 to 33971; then python reports/external-2026-12-13/compare_seeds.py reports/difftest-ext-2026-12-10/seeds.jsonl.gz my-seeds.jsonl",
+ "code_version": "verifier efec2e9",
+ "result": "REPRODUCED",
+ "output_sha256": "12d329e745e62bd55b253bf6261bade9e96fbf8dd71d6de8578705a2e309b072",
+ "notes": "100 seeds he chose himself, 1,000,000 cases; 100 of 100 seed reports identical to the published lines except the timings; the author re-ran the comparison on his file with the same result. As a volunteer of the author he does not count as an independent checker: the receipt adds a platform (Windows 11 with WSL2), not independence. Named with his consent. Report: https://github.com/gon-foundation/verifier/tree/main/reports/external-2026-12-21-pvynych"
+}
