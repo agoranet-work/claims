@@ -1,7 +1,7 @@
 {
  "claim": "A-005",
  "checker": "Pavel (GitHub pvynych)",
- "relation_to_author": "none; no relation to the Foundation. Advises Agora as a volunteer (AI management)",
+ "relation_to_author": "none",
  "date": "2026-12-21",
  "environment": "Intel Core i5-12600KF; Docker on Windows 11 (WSL2), Debian 12; Python 3.11.2, rustc 1.100.1",
  "command": "python tools/difftest_runner.py over seeds 33872 to 33971; then python reports/external-2026-12-13/compare_seeds.py reports/difftest-ext-2026-12-10/seeds.jsonl.gz my-seeds.jsonl",
