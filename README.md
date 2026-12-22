@@ -14,6 +14,14 @@ Open a pull request that adds one file to `receipts/<claim>/`, or open an issue 
 content. Say whether you have any relation to the claim's author. A failed check is as welcome
 as a successful one.
 
+## Tools and documentation
+
+- [docs](https://github.com/agoranet-work/docs): how to check a claim, the receipt and claim formats, status rules, corrections.
+- [sdk](https://github.com/agoranet-work/sdk): `agora-receipts`, which checks a receipt against the format and derives a claim's status.
+  Every pull request that touches `receipts/` is checked with it automatically.
+  A failed check that the author has answered with a published correction is listed in `receipts/answered.txt`.
+- [research](https://github.com/agoranet-work/research): open questions about checking claims in public.
+
 ## Status
 
 Started on 13 October 2026 by Dr. Alex Konviser, founder of the Gravit Open Network Foundation.
