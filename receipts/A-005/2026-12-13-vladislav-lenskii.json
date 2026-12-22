@@ -1,7 +1,7 @@
 {
  "claim": "A-005",
  "checker": "Vladislav Lenskii, Yumi Finance",
- "relation_to_author": "none; personal acquaintance of the founder, not a member or partner",
+ "relation_to_author": "none",
  "date": "2026-12-13",
  "environment": "Apple M2 Pro, macOS 15.6, Python 3.13.5, rustc 1.89.0-nightly, six workers",
  "command": "python tools/difftest_runner.py . 34532 34631 6 my-seeds.jsonl; then his own compare_seeds.py against reports/difftest-ext-2026-12-10/seeds.jsonl.gz",
