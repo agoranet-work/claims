@@ -1,0 +1,32 @@
+name: receipts
+
+on:
+  pull_request:
+    paths: ["receipts/**", ".github/workflows/receipts.yml"]
+  push:
+    branches: [main]
+    paths: ["receipts/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # agora-receipts, pinned to a commit of https://github.com/agoranet-work/sdk
+      - run: pip install "git+https://github.com/agoranet-work/sdk@f9e82640a00734f9798fffb782703325ef87ef4e"
+      - name: Every receipt matches the published format
+        run: python -m agora_receipts check receipts/*/*.json
+      - name: Status of each claim, derived from its receipts (for information)
+        run: |
+          for d in receipts/*/; do
+            c=$(basename "$d")
+            ans=$(grep -v '^#' receipts/answered.txt | awk -v c="$c" -F'[/ ]' '$1==c {print $2}')
+            echo "== $c"
+            python -m agora_receipts status "$d" ${ans:+--answered $ans}
+          done

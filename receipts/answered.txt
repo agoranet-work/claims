@@ -1,0 +1,3 @@
+# NOT REPRODUCED receipts that the author has answered with a published correction.
+# One line per receipt: <claim>/<receipt file> <link to the correction>
+A-001/2026-10-13-author-python39.json https://github.com/gon-foundation/gravit-eval-pack/pull/2
