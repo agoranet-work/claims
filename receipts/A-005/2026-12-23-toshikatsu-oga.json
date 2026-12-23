@@ -1,0 +1,12 @@
+{
+ "claim": "A-005",
+ "checker": "Toshikatsu Oga, The HORIZONs Co., Ltd.",
+ "relation_to_author": "no employment, funding or shared ownership; the checker is a member of the Board of the Open Verifiable AI Consortium, whose initiator is the Foundation, and holds a lifetime licence of the Gravit Verifier granted by the Foundation (both disclosed at https://ovaic.org/governance)",
+ "date": "2026-12-23",
+ "environment": "Apple M3 Pro, 12 cores, macOS 26.3.1, Python 3.14.10, rustc 1.100.1, cryptography 50.0.1, PyYAML 6.0.3; macOS sandbox, no network during the run",
+ "command": "python tools/difftest_runner.py . 35883 36182 6 my-seeds.jsonl; then a check of our own against reports/difftest-ext-2026-12-10/seeds.jsonl.gz, and compare_seeds.py",
+ "code_version": "verifier 97fedf4",
+ "result": "REPRODUCED",
+ "output_sha256": "c34946e28ec6e0e9fa24eea13766022757bb7beb2f2c854e0ae5da68af1c3bad",
+ "notes": "A sample, not the whole claim: 300 of the 10,000 published seeds, 3,000,000 of the 100,000,000 cases (3 percent). The claim's second sentence, on 300,000,000 cases in all, was not checked. The seeds were fixed before any code was fetched, and the SHA-256 of the list, 7a41ca8785a604d1e7a99442d62c29f15b1f8233ad6781bb9c3225e61cd2401e, was sent to the author on 15 December 2026. Every planned seed is in the output exactly once, mismatches are 0, and 300 of 300 lines equal the published ones apart from the two timings. No Cargo.lock is committed at 97fedf4; the one generated when we fetched has the SHA-256 21e62d1ab8fc592f6be9c0ad1f67b56c9eaaa589ef290ee2560e2d058fe91afd. output_sha256 is that of my-seeds.jsonl. This is an external sample reproduction using the Foundation's Python and Rust implementations. It is not an independent implementation and not a security audit. Executed by a scripted session on the checker's machine."
+}
